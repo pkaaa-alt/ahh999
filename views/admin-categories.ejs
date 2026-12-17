@@ -1,0 +1,1 @@
+<%- include('partials-top',{title:'หมวดหมู่ DDC'}) %><h1>หมวดหมู่หนังสือ DDC</h1><p class="muted">ระบบทศนิยมดิวอี้ 10 หมวดหลัก</p><div class="categories"><% categories.forEach(c=>{ %><div class="category"><b><%= c.code %></b><span><%= c.name %></span><small><%= c.book_count %> รายการ</small></div><% }) %></div><%- include('partials-bottom') %>

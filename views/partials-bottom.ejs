@@ -1,0 +1,17 @@
+</main><footer>ระบบจัดการห้องสมุด · Node.js + SQLite</footer>
+<script>
+  document.addEventListener('click', function (event) {
+    const button = event.target.closest('.password-toggle');
+    if (!button) return;
+    const wrapper = button.closest('.password-field');
+    const input = wrapper && wrapper.querySelector('input');
+    if (!input) return;
+    const show = input.type === 'password';
+    input.type = show ? 'text' : 'password';
+    button.setAttribute('aria-pressed', String(show));
+    button.setAttribute('aria-label', show ? 'ซ่อนรหัสผ่าน' : 'แสดงรหัสผ่าน');
+    button.setAttribute('title', show ? 'ซ่อนรหัสผ่าน' : 'แสดงรหัสผ่าน');
+    button.textContent = show ? '🙈' : '👁';
+  });
+</script>
+</body></html>
